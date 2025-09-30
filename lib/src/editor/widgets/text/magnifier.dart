@@ -20,22 +20,25 @@ class QuillMagnifier extends StatelessWidget {
         decoration: BoxDecoration(
             borderRadius: BorderRadius.circular(20),
         ),
-        child: RawMagnifier(
-          clipBehavior: Clip.hardEdge,
-          decoration: MagnifierDecoration(
-            shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(20)),
-            shadows: const [
-              BoxShadow(
-                color: Colors.black26,
-                spreadRadius: 2,
-                blurRadius: 5,
-                offset: Offset(3, 3), // changes position of shadow
-              ),
-            ],
+        child: ClipRRect(
+          clipBehavior: Clip.hardEdge, // 将裁剪行为移到 ClipRRect
+          borderRadius: BorderRadius.circular(20), // 保持与原装饰相同的圆角
+          child: RawMagnifier(
+            decoration: MagnifierDecoration(
+              shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(20)),
+              shadows: const [
+                BoxShadow(
+                  color: Colors.black26,
+                  spreadRadius: 2,
+                  blurRadius: 5,
+                  offset: Offset(3, 3),
+                ),
+              ],
+            ),
+            size: const Size(100, 45),
+            focalPointOffset: const Offset(5, 55),
+            magnificationScale: 1.3,
           ),
-          size: const Size(100, 45),
-          focalPointOffset: const Offset(5, 55),
-          magnificationScale: 1.3,
         ),
       ),
     );

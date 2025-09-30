@@ -1,0 +1,16 @@
+{
+  "name": "entry",
+  "version": "1.0.0",
+  "description": "Please describe the basic information.",
+  "main": "",
+  "author": "",
+  "license": "",
+  "dependencies": {
+    "flutter_keyboard_visibility_temp_fork": "file:../har/flutter_keyboard_visibility_temp_fork.har",
+    "@ohos/flutter_ohos": "har/flutter.har",
+    "quill_native_bridge_ohos": "file:../har/quill_native_bridge_ohos.har",
+    "image_picker_ohos": "file:../har/image_picker_ohos.har",
+    "url_launcher_ohos": "file:../har/url_launcher_ohos.har",
+    "video_player_ohos": "file:../har/video_player_ohos.har"
+  }
+}
