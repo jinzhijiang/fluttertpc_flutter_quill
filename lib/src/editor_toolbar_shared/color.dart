@@ -20,11 +20,12 @@ Color hexToColor(String? hexString) {
 // Without the hash sign (`#`).
 String colorToHex(Color color) {
   int floatToInt8(double x) => (x * 255.0).round() & 0xff;
+  int intToInt8(int x) => x & 0xff;
 
-  final alpha = floatToInt8(color.a);
-  final red = floatToInt8(color.r);
-  final green = floatToInt8(color.g);
-  final blue = floatToInt8(color.b);
+  final alpha = intToInt8(color.alpha);
+  final red = intToInt8(color.red);
+  final green = intToInt8(color.green);
+  final blue = intToInt8(color.blue);
 
   return '${alpha.toRadixString(16).padLeft(2, '0')}'
           '${red.toRadixString(16).padLeft(2, '0')}'
