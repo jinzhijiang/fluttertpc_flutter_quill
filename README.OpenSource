@@ -1,0 +1,11 @@
+[
+    {
+        "Name": "flutter_quill",
+        "License": "MIT License",
+        "License File": "LICENSE",
+        "Version Number": "11.4.1",
+        "Owner": "xuchang@openvalley.net",
+        "Upstream URL": "https://github.com/singerdmx/flutter-quill/",
+        "Description": "Flutter Quill is a rich text editor and a Quill component for Flutter."
+    }
+]
