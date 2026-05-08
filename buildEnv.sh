@@ -11,4 +11,4 @@
  # limitations under the License.
 
  BUILD_PKG_DIR=example
- FLUTTER_SDK_VERSION=oh-3.7.12-dev-6.0
+ FLUTTER_SDK_VERSION=3.27.5-ohos-1.0.1
