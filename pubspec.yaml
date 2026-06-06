@@ -56,11 +56,11 @@ dependencies:
       path: packages/url_launcher/url_launcher
   flutter_keyboard_visibility:
     git:
-      url: https://gitcode.com/openharmony-sig/flutter_keyboard_visibility.git
+      url: https://gitcode.com/CPF-Flutter/flutter_keyboard_visibility.git
       path: flutter_keyboard_visibility
   quill_native_bridge:
     git:
-      url: https://gitcode.com/openharmony-sig/fluttertpc_quill_native_bridge.git
+      url: https://gitcode.com/CPF-Flutter/fluttertpc_quill_native_bridge.git
       path: quill_native_bridge
 
 dev_dependencies:
