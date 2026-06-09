@@ -20,7 +20,7 @@ Go to the project directory and add the following dependencies in pubspec.yaml:
 dependencies:
   flutter_quill:  
     git:
-      url: https://gitcode.com/openharmony-sig/fluttertpc_flutter_quill.git
+      url: https://gitcode.com/CPF-Flutter/fluttertpc_flutter_quill.git
 ...
 ```
 

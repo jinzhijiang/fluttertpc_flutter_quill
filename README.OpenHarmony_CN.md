@@ -20,7 +20,7 @@
 dependencies:
   flutter_quill:  
     git:
-      url: https://gitcode.com/openharmony-sig/fluttertpc_flutter_quill.git
+      url: https://gitcode.com/CPF-Flutter/fluttertpc_flutter_quill.git
 ...
 ```
 
