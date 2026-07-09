@@ -21,8 +21,16 @@ dependencies:
   flutter_quill:  
     git:
       url: https://gitcode.com/CPF-Flutter/fluttertpc_flutter_quill.git
+      ref: TAG #根据下面框架版本选择TAG
+      #ref: 11.4.1-ohos.1.0.0-beta.1
 ...
 ```
+
+### TAG 版本对应表
+| Flutter 框架版本 | TAG                     | 分支     |
+|--------------|-------------------------|--------|
+| 3.27        | 11.4.1-ohos.1.0.0-beta.1 | master |
+| 3.35        | 11.4.1-ohos.1.0.0-beta.1  | master |
 
 执行命令
 
