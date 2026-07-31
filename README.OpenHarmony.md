@@ -21,8 +21,16 @@ dependencies:
   flutter_quill:  
     git:
       url: https://gitcode.com/CPF-Flutter/fluttertpc_flutter_quill.git
+      ref: TAG # Select the TAG according to the framework version below
+      #ref: 11.4.1-ohos.1.0.0
 ...
 ```
+
+### TAG Version Correspondence Table
+| Flutter Framework Version | TAG                     | Branch |
+|---------------------------|-------------------------|--------|
+| 3.27                      | 11.4.1-ohos.1.0.0       | master |
+| 3.35                      | 11.4.1-ohos.1.0.0       | master |
 
 Execute Command
 
